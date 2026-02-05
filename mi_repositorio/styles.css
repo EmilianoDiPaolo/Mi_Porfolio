@@ -1,14 +1,9 @@
 :root {
-    /* Paleta hecha con IA con mis especificaciones */
-    --bg-primary:    #0f0f11;       
-    --bg-secondary:  #17171a;       
-    --accent:        #a855f7;      
-    --accent-hover:  #c084fc;
-    --text-primary:  #f1f1f1;
-    --text-secondary:#a1a1aa;
-    --gray-border:   #2a2a2f;
-    --gradient-start:#6b21a8;
-    --gradient-end:  #000000;
+    --bg-primary: #0f0f11;
+    --accent: #a855f7;
+    --accent-hover: #c084fc;
+    --text-primary: #f1f1f1;
+    --text-secondary: #a1a1aa;
 }
 
 * {
@@ -20,52 +15,63 @@
 body {
     font-family: 'Montserrat', sans-serif;
     padding-top: 70px;
+
     display: flex;
     flex-direction: column;
-     background-image:linear-gradient(
-        rgba(88, 24, 124, 0.75), rgba(0, 0, 0, 0.92)),
-
-        url(https://images.unsplash.com/photo-1642219250485-000d7d33a87b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
-    
     min-height: 100vh;
-    
+
+    background-image: linear-gradient(
+        rgba(88, 24, 124, 0.75),
+        rgba(0, 0, 0, 0.92)
+    ),
+    url(https://images.unsplash.com/photo-1642219250485-000d7d33a87b?q=80&w=687&auto=format&fit=crop);
+
     background-size: cover;
     background-position: center;
 }
+
 main {
     flex: 1;
 }
 
+main h1 {
+    color: var(--text-primary);
+}
+
+
+
+/* Navbar */
 .navbar {
     background: transparent;
-    transition: all 0.4s ease;
     backdrop-filter: blur(8px);
 }
+
 .navbar-brand {
     font-size: 1.5rem;
 }
-.navbar-nav .nav-link{
+
+.navbar-nav .nav-link {
     font-size: 1.3rem;
 }
 
-.hero-img {
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 4px solid rgba(255,255,255,0.3);
+/* Hero */
+.hero-presentacion {
+    color: var(--text-primary);
 }
 
-.hero-presentacion img{
-    max-width: 300px;
-    width: 80%;
-    height: auto;
+.hero-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
     border: 3px solid var(--accent);
 }
+
 .description {
-    color: #f1f1f1;
+    color: var(--text-primary);
 }
 
+/* Stack */
 .stack {
     color: var(--text-primary);
 }
@@ -77,6 +83,10 @@ main {
     font-weight: 600;
     color: var(--text-primary);
     background: rgba(15, 15, 17, 0.8);
+    transition: 
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
 }
 
 .tech-card:hover {
@@ -85,7 +95,31 @@ main {
     box-shadow: 0 10px 20px rgba(168, 85, 247, 0.2);
 }
 
+
+/* Footer */
 footer {
     color: var(--text-secondary);
     background-color: rgba(15, 15, 17, 0.8);
+}
+
+
+
+
+/*  PROYECTOS */
+
+.in-process {
+    background: rgba(168, 85, 247, 0.05);
+    border: 1px solid rgba(168, 85, 247, 0.5);
+    color: var(--accent);
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.in-process:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: white;
 }
