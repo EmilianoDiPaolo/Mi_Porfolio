@@ -1,4 +1,5 @@
 :root {
+    /* Paleta hecha con IA con mis especificaciones */
     --bg-primary:    #0f0f11;       
     --bg-secondary:  #17171a;       
     --accent:        #a855f7;      
@@ -19,22 +20,32 @@
 body {
     font-family: 'Montserrat', sans-serif;
     padding-top: 70px;
+    display: flex;
+    flex-direction: column;
      background-image:linear-gradient(
         rgba(88, 24, 124, 0.75), rgba(0, 0, 0, 0.92)),
 
         url(https://images.unsplash.com/photo-1642219250485-000d7d33a87b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
     
     min-height: 100vh;
-    min-width: 100vh;
     
     background-size: cover;
     background-position: center;
+}
+main {
+    flex: 1;
 }
 
 .navbar {
     background: transparent;
     transition: all 0.4s ease;
     backdrop-filter: blur(8px);
+}
+.navbar-brand {
+    font-size: 1.5rem;
+}
+.navbar-nav .nav-link{
+    font-size: 1.3rem;
 }
 
 .hero-img {
@@ -45,29 +56,36 @@ body {
   border: 4px solid rgba(255,255,255,0.3);
 }
 
-.custom-navbar {
-    height: 64px;
-    background: rgba(15, 15, 17, 0.65);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    transition: background 0.3s ease;
+.hero-presentacion img{
+    max-width: 300px;
+    width: 80%;
+    height: auto;
+    border: 3px solid var(--accent);
+}
+.description {
+    color: #f1f1f1;
 }
 
-.navbar-brand {
-    font-family: 'Poppins', sans-serif;
+.stack {
+    color: var(--text-primary);
+}
+
+.tech-card {
+    padding: 25px 15px;
+    border: 2px solid var(--accent);
+    border-radius: 12px;
     font-weight: 600;
-    font-size: 1rem;
     color: var(--text-primary);
+    background: rgba(15, 15, 17, 0.8);
 }
 
-.navbar-nav .nav-link {
-    font-size: 0.95rem;
+.tech-card:hover {
+    background: rgba(23, 23, 26, 0.9);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(168, 85, 247, 0.2);
+}
+
+footer {
     color: var(--text-secondary);
-    padding: 0;
-    transition: color 0.3s ease;
-}
-
-.navbar-nav .nav-link:hover,
-.navbar-nav .nav-link.active {
-    color: var(--text-primary);
+    background-color: rgba(15, 15, 17, 0.8);
 }
