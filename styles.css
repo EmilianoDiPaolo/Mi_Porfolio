@@ -124,7 +124,22 @@ footer {
     color: white;
 }
 
+.project-back {
+    background-image: 
+        linear-gradient(
+            rgba(15, 15, 17, 0.85),
+            rgba(15, 15, 17, 0.85)
+        ),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE_-k3bcOp18T92BV7_5NNR7nNddbsG5brdw&s");
 
+    background-size: cover;
+    background-position: center;
+}
+
+.project-content {
+    position: relative;
+    z-index: 1;
+}
 
 /* CONTACTO */
 
